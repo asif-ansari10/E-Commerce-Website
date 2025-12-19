@@ -1,0 +1,18 @@
+# Node
+node_modules/
+build/
+dist/
+.env
+
+# Java / Spring Boot
+target/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
